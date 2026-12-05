@@ -1,0 +1,12 @@
+{
+  "name": "aether-command-4x",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:worker": "npm --prefix worker run dev",
+    "build": "npm --prefix frontend run build",
+    "test": "node --experimental-strip-types shared/game.test.ts"
+  }
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>AETHER COMMAND: Sector 4X</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <!-- Top Command Bar -->
+      <header class="top-bar">
+        <div class="top-row">
+          <div class="turn-badge" id="hud-turn">ХОД 1</div>
+          <div class="inf-badge" id="hud-influence">👑 10</div>
+          <button class="btn-end-turn" id="btn-end-turn">Завершить ход ⏭</button>
+        </div>
+        <div class="res-strip" id="res-strip"></div>
+      </header>
+
+      <!-- Main Viewport (switches between 5 tabs) -->
+      <main class="viewport">
+        <!-- TAB 1: MAP -->
+        <section class="tab-pane active" id="pane-map">
+          <div class="map-toolbar">
+            <div class="layer-group">
+              <button class="chip active" data-layer="tactical">Тактика</button>
+              <button class="chip" data-layer="resources">Ресурсы</button>
+              <button class="chip" data-layer="control">Контроль</button>
+            </div>
+            <div class="zoom-group">
+              <button class="chip" id="btn-zoom-out">－</button>
+              <button class="chip" id="btn-zoom-in">＋</button>
+            </div>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="hex-canvas"></canvas>
+          </div>
+          <div class="hex-inspector" id="hex-inspector"></div>
+          <div class="log-strip" id="log-strip"></div>
+        </section>
+
+        <!-- TAB 2: BASE / BUILD -->
+        <section class="tab-pane" id="pane-base"></section>
+
+        <!-- TAB 3: UNIT DESIGNER -->
+        <section class="tab-pane" id="pane-designer"></section>
+
+        <!-- TAB 4: TECH TREE -->
+        <section class="tab-pane" id="pane-tech"></section>
+
+        <!-- TAB 5: MARKET & SECTOR -->
+        <section class="tab-pane" id="pane-market"></section>
+      </main>
+
+      <!-- Bottom 5-Tab Navigation -->
+      <nav class="bottom-nav">
+        <button class="nav-btn active" data-tab="map"><span>🗺️</span><small>Карта</small></button>
+        <button class="nav-btn" data-tab="base"><span>🏗️</span><small>База</small></button>
+        <button class="nav-btn" data-tab="designer"><span>🛠️</span><small>Юниты</small></button>
+        <button class="nav-btn" data-tab="tech"><span>🧬</span><small>Наука</small></button>
+        <button class="nav-btn" data-tab="market"><span>📈</span><small>Биржа</small></button>
+      </nav>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+name = "aether-command-worker"
+main = "src/index.ts"
+compatibility_date = "2025-02-01"
+
+[vars]
+DEV_MODE = "false"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "aether_command_db"
+database_id = "cf992197-0cb9-4fac-9eea-acf32e76bb07"
